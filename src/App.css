@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+header {
+  position: relative;
+  width: 100%;
+  background-color: #FFF8E8;
+}
+
+img {
+  width: 100%;
+  height: 85vh;
+  object-fit: cover;
+  object-position: center;
+}
+
+.page-title {
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: 26px;
+  font-style: italic;
+  color: rgb(75, 30, 30);
+}
+
+#nav-bar {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background-color: #FCD0A1;
+}
+
+.nav-list {
+  width: 25%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  list-style-type: none;
+}
+
+.nav-btn {
+  text-decoration: none;
+  color: rgb(75, 30, 30);
+  font-size: 17px;
+  font-weight: 600;
+  padding: 5px 15px;
+  border: 1px solid black;
+  border-radius: 3px;
+}
+
+.nav-btn:hover {
+  text-transform: uppercase;
+  background-color: rgb(75, 30, 30);
+  color: #fff;
+  font-weight: 600;
+}
+
+main {
+  margin-top: -6px;
+  padding-bottom: 80px;
+  background-color: #FFF8E8;
+}
+
+.section-header {
+  padding: 20px 30px 10px;
+  color: rgb(75, 30, 30);
+}
+
+.blog-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+}
+
+.blog-post {
+  width: 30%;
+  text-align: justify;
+  line-height: 1.7;
+  padding: 15px 25px;
+  border: 1px solid hsl(0, 0%, 49%);
+  border-radius: 5px;
+  margin-top: 30px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.blog-post:hover {
+  cursor: pointer;
+  transform: translate(3px, -4px);
+  box-shadow: 3px 4px 25px rgb(180, 180, 162);
+  border: none;
+}
+
+.blog-title {
+  text-align: left;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+footer {
+  background-color: rgba(252, 208, 161, 0.4);
+  line-height: 1.8;
+}
+
+footer p {
+  padding: 0 20px 10px;
+}
+
+.footer-page-title {
+  font-size: 17px;
+}
+
+hr {
+  width: 50%;
+  margin: 15px auto;
+  border: 0;
+  border-top: 1px solid rgb(75, 30, 30);
+}
+
+.foot-note {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
